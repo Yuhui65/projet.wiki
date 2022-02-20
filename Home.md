@@ -30,8 +30,8 @@
 - Créer un compte administrateur :il faut être administrateur 
 
 ## Cas d'utilisation
--Diagramme UML à produire.
--Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
+- Diagramme UML à produire.
+- Pas seulement réaliser les schémas/diagrammes, mais les expliquer, à l'oral & à l'écrit dans le dossier. 
 Etapes, les choses ne sont pas dans n'importe quel ordre, définir... 
 
 ## Zoning
